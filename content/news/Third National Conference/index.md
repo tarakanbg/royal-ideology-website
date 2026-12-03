@@ -6,15 +6,14 @@ slug            : "third-national-conference"  # slug (URL segment) for this pos
 
 description     : "Организирана от департамент \"Средиземноморски и Източни изследвания\" и Български институт по египтология към НБУ"
 summary         : "Организирана от департамент \"Средиземноморски и Източни изследвания\" и Български институт по египтология към НБУ"
-keywords        : ["SEO keyword 1", "SEO keyword 2", "SEO keyword 3"]
-tags            : ["събития", "новини", "НБУ"]
+keywords        : ["събития", "новини", "НБУ", "конференции"]
+tags            : ["събития", "новини", "НБУ", "конференции"]
 
 params:
   neso:
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
       image    : "Thoth.jpg"  # just put the filename if the cover lives in the same bundle as the md
-     
 ---
 
 На третата [Национална конференция по египтология](https://news.nbu.bg/bg/events/treta-nacionalna-konferenciq-po-egiptologiq-v-proslava-na-tot!95118), проведена на 19.05.2026 г., Елена Кормева и Милен Миланов - членове на екипа и студенти в Докторска програма на НБУ, изнесоха доклади, свързани с царската идеология през древността.
