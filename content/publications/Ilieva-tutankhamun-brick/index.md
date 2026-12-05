@@ -13,10 +13,13 @@ params:
   neso:
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
-      image    : "silieva-brick.jpg"  # just put the filename if the cover lives in the same bundle as the md
+      image    : "silieva-bricks.jpg"  # just put the filename if the cover lives in the same bundle as the md
+      caption  : "The magical bricks found in situ in the niches of Tutankhamnun’s tomb with the images of Osiris, Anubis, mummified human figure and Djed-pillar (© Griffith Institute, University of Oxford)"    # optional; shown under the cover image
 ---
 
 > [!WARNING]
 > Тази статия е публикувана преди началото на проекта и не е част от финансираните изследвания. Въпреки това, тя предоставя ценна информация за идеологията на древноегипетския цар и неговата роля.
+
+Публикувана в: „В прослава на Тот: Част II",сборник от II Национална конференция по египтология. София, 2025. 
 
 [Свали статията в PDF формат](silieva-brick.pdf)

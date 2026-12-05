@@ -14,6 +14,7 @@ params:
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
       image    : "merikare-pCarslberg.jpg" # just put the filename if the cover lives in the same bundle as the md
+      caption  : "P. Carlsberg 6, the Teachings for King Merikare (© Papyrus Carlsberg Collection)"    # optional; shown under the cover image
 ---
 Това изследване е финансирано от Национален фонд „Научни изследвания“ към
 Министерството на образованието и науката, Конкурс за финансова подкрепа на
