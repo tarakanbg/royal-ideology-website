@@ -11,6 +11,7 @@ tags            : ["Египет", "Емил Бузов", "публикации"
 
 params:
   neso:
+    author    : "доц. д-р Емил Бузов"
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
       image    : "ebuzov-hordjedef.jpg"  # just put the filename if the cover lives in the same bundle as the md

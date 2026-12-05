@@ -11,6 +11,7 @@ tags            : ["Египет", "Светла Илиева", "публика�
 
 params:
   neso:
+    author    : "д-р Светла Илиева"
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
       image    : "silieva-bricks.jpg"  # just put the filename if the cover lives in the same bundle as the md

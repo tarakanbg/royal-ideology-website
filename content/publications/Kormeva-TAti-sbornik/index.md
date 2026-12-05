@@ -11,6 +11,7 @@ tags            : ["Елена Кормева", "Египет", "публика�
 
 params:
   neso:
+    author    : "Елена Кормева"
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
       image    : "TAtj.jpg"  # just put the filename if the cover lives in the same bundle as the md

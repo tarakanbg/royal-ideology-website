@@ -11,6 +11,7 @@ tags            : ["публикации", "Йордан Чобанов", "Ег�
 
 params:
   neso:
+    author    : "ас. д-р Йордан Чобанов"
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
       image    : "p_Boulaq_17-2.jpg"  # just put the filename if the cover lives in the same bundle as the md
